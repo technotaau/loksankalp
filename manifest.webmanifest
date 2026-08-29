@@ -1,10 +1,10 @@
 {
-  "name": "लोकसंकल्प",
-  "short_name": "लोकसंकल्प",
-  "start_url": "./index.html",
-  "display": "standalone",
-  "background_color": "#fffdf8",
-  "theme_color": "#1e3a8a",
-  "lang": "hi",
-  "icons": [{"src":"images/favicon.png","sizes":"64x64","type":"image/png"}]
+ "name": "लोकसंकल्प",
+ "short_name": "लोकसंकल्प",
+ "start_url": "./index.html",
+ "display": "standalone",
+ "background_color": "#fffdf8",
+ "theme_color": "#1e3a8a",
+ "lang": "hi",
+ "icons": [{"src":"images/favicon.png","sizes":"64x64","type":"image/png"}]
 }
