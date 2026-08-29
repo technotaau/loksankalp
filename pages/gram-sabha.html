@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ग्राम लोकसंकल्प सभा | लोकसंकल्प</title>
+  <meta name="description" content="गाँव से शुरू होगा परिवर्तन। सभा आयोजित करें, रिपोर्ट अपलोड करें, राजस्थान के जिले देखें।" />
+  <link rel="canonical" href="https://technotaau.github.io/loksankalp/pages/gram-sabha.html" />
+  <meta property="og:title" content="ग्राम लोकसंकल्प सभा | लोकसंकल्प" />
+  <meta property="og:description" content="गाँव से शुरू होगा परिवर्तन। सभा आयोजित करें, रिपोर्ट अपलोड करें, राजस्थान के जिले देखें।" />
+  <meta property="og:locale" content="hi_IN" />
+  <meta name="theme-color" content="#1e3a8a" />
+  <link rel="icon" href="../images/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="site-header" id="site-header"></header>
+  <main id="main">
+    
+<section class="page-hero wrap">
+  <p class="crumb">होम / ग्राम सभा</p>
+  <h1>गाँव से शुरू होगा परिवर्तन</h1>
+  <p style="color:var(--muted);max-width:62ch">ग्राम लोकसंकल्प सभा अभियान की नींव है। शिक्षक, विद्यार्थी, अभिभावक, पंचायत, महिला समूह और युवा एक साथ बैठते हैं।</p>
+</section>
+<section class="bg-cream" style="padding-top:28px">
+  <div class="wrap two">
+    <div class="photo"><img src="../images/sabha.jpg" alt="ग्राम सभा" /></div>
+    <div>
+      <h2>सभा के उद्देश्य</h2>
+      <ul class="plain" style="margin-top:12px">
+        <li>नशे के सामाजिक दुष्प्रभावों पर संवाद</li>
+        <li>Good Parenting को बढ़ावा</li>
+        <li>सकारात्मक संगति की चर्चा</li>
+        <li>नशामुक्त आयोजनों का संकल्प</li>
+        <li>ग्राम लोकसंकल्प समिति का गठन</li>
+      </ul>
+      <p style="margin-top:14px"><a class="btn btn-primary" href="gram-samiti.html">समिति की भूमिका देखें</a></p>
+    </div>
+  </div>
+</section>
+<section>
+  <div class="wrap">
+    <div class="section-title"><h2>राजस्थान — जिला चुनें</h2><p>नमूना आँकड़े। असली डेटा जुड़ने पर यही जगह जीवित रहेगी।</p></div>
+    <div class="two">
+      <div class="districts" id="districts"></div>
+      <div class="panel" id="district-panel"><p>कोई जिला चुनिए। सभाएँ, समितियाँ और संकल्प दिखेंगे।</p></div>
+    </div>
+  </div>
+</section>
+<section class="bg-mist">
+  <div class="wrap">
+    <h2>सभा की रिपोर्ट अपलोड करें</h2>
+    <form class="card" style="margin-top:14px" onsubmit="event.preventDefault();this.querySelector('.ok').hidden=false;">
+      <div class="row"><label>गाँव का नाम</label><input required /></div>
+      <div class="row"><label>जिला</label><input required /></div>
+      <div class="row"><label>प्रतिभागियों की संख्या</label><input type="number" min="1" /></div>
+      <div class="row"><label>संक्षिप्त रिपोर्ट</label><textarea></textarea></div>
+      <div class="row"><label>सभा / संकल्प की फोटो</label><input type="file" accept="image/*" /></div>
+      <button class="btn btn-primary" type="submit">रिपोर्ट भेजें</button>
+      <p class="ok" hidden style="margin-top:10px;font-weight:800">धन्यवाद। रिपोर्ट स्थानीय रूप से दर्ज हुई (डेमो)।</p>
+    </form>
+  </div>
+</section>
+
+  </main>
+  <footer class="footer" id="site-footer"></footer>
+  <nav class="dock" id="dock" aria-label="तीन मुख्य काम"></nav>
+  <script src="../js/site.js" defer></script>
+  <script src="../js/pages.js" defer></script>
+</body>
+</html>
